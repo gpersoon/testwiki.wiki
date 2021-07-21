@@ -1,4 +1,4 @@
-Check the return value of function in a different way that you should.
+Check the return value of function in a different way than you should.
 
 For example a function returns 0 on error.
 And the interpretation check for -1.
